@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arwyn Jericho S. San Roque — Web Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Arwyn Jericho S. San Roque, Information Technology student and web developer. Front end, back end, SQL and Google Cloud." />
+  <meta name="theme-color" content="#f6f7fb" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">AS</span>
+        <span class="brand-text">Arwyn Jericho San Roque</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="dot" aria-hidden="true"></span>
+            Open to internship
+          </p>
+          <h1>
+            I design and build web systems that
+            <span class="accent">work end to end.</span>
+          </h1>
+          <p class="lede">
+            Information Technology student and web developer. I build the front end
+            with HTML and CSS, the back end with PHP, and the database with MySQL,
+            MariaDB or PostgreSQL. I test what I build before I hand it over.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              See my work
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 4l6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost" href="mailto:your.email@example.com">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14v10H3z" /><path d="M3 5l7 6 7-6" /></svg>
+              Email me
+            </a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>4</strong><span>projects built</span></li>
+            <li><strong>11</strong><span>skills and tools</span></li>
+            <li><strong>BSIT</strong><span>student</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card" aria-hidden="true">
+          <div class="code-head">
+            <span class="dot red"></span><span class="dot amber"></span><span class="dot green"></span>
+            <span class="code-name">profile.php</span>
+          </div>
+          <pre class="code"><code><span class="c-key">$me</span> = [
+  <span class="c-prop">"role"</span>  =&gt; <span class="c-str">"Web developer"</span>,
+  <span class="c-prop">"front"</span> =&gt; [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JS"</span>],
+  <span class="c-prop">"back"</span>  =&gt; [<span class="c-str">"PHP"</span>, <span class="c-str">"SQL"</span>],
+  <span class="c-prop">"db"</span>    =&gt; [<span class="c-str">"MySQL"</span>, <span class="c-str">"MariaDB"</span>],
+  <span class="c-prop">"cloud"</span> =&gt; <span class="c-str">"Google Cloud"</span>,
+  <span class="c-prop">"tests"</span> =&gt; <span class="c-num">true</span>,
+];
+
+<span class="c-key">return</span> <span class="c-var">$me</span>;</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div>
+          <p class="section-label">01 — About</p>
+          <h2>I like to see a system work from the first click to the last row.</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I am Arwyn Jericho S. San Roque, a Bachelor of Science in Information
+            Technology student. I work as a web designer, a front-end developer and a
+            back-end developer.
+          </p>
+          <p>
+            I build the page layout with HTML and CSS, the logic with PHP, and the
+            data layer with SQL on MySQL, MariaDB or PostgreSQL. I also deploy on
+            Google Cloud and test each feature before I show it to a user.
+          </p>
+          <p>
+            I have finished four projects: a hostel management system, a UI visual
+            builder, Clash of Mercy and NextToMeet. Each one taught me how to plan a
+            database, write clean code and fix problems that only show up in real use.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-tint" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">02 — Skills</p>
+          <h2>What I work with</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Front end</h3>
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Web design</li>
+              <li>Front-end development</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Back end</h3>
+            <ul>
+              <li>PHP</li>
+              <li>Back-end development</li>
+              <li>SQL</li>
+              <li>Testing</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Database</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>MariaDB</li>
+              <li>PostgreSQL</li>
+              <li>Database design</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3>Cloud and tools</h3>
+            <ul>
+              <li>Google Cloud</li>
+              <li>Git and GitHub</li>
+              <li>Web hosting</li>
+              <li>Debugging</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">03 — Projects</p>
+          <h2>Four finished projects</h2>
+          <p class="section-note">Each one solved a real problem and runs from start to finish.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">01</span>
+              <div class="project-links">
+                <a href="#" aria-label="Project demo">Demo</a>
+                <a href="#" aria-label="Source code">Code</a>
+              </div>
+            </div>
+            <h3>Hostel Management System</h3>
+            <p>
+              A web system for a student hostel. Students book a room, and staff see
+              room status, occupant records and payments in one dashboard.
+            </p>
+            <ul class="tags">
+              <li>PHP</li><li>MySQL</li><li>HTML/CSS</li>
+            </ul>
+            <p class="project-win">Replaces paper forms and manual room lists.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">02</span>
+              <div class="project-links">
+                <a href="#" aria-label="Project demo">Demo</a>
+                <a href="#" aria-label="Source code">Code</a>
+              </div>
+            </div>
+            <h3>UI Visual Builder</h3>
+            <p>
+              A drag-and-drop tool that builds page layouts without code. Users place
+              blocks, change the style, and export clean HTML and CSS.
+            </p>
+            <ul class="tags">
+              <li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+            <p class="project-win">Lets a non-coder make a page in minutes.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">03</span>
+              <div class="project-links">
+                <a href="#" aria-label="Project demo">Demo</a>
+                <a href="#" aria-label="Source code">Code</a>
+              </div>
+            </div>
+            <h3>Clash of Mercy</h3>
+            <p>
+              A browser game project with player accounts and a score board. Player
+              data and scores are saved in the database after each match.
+            </p>
+            <ul class="tags">
+              <li>PHP</li><li>MariaDB</li><li>JavaScript</li>
+            </ul>
+            <p class="project-win">Handles many players at the same time.</p>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-index">04</span>
+              <div class="project-links">
+                <a href="#" aria-label="Project demo">Demo</a>
+                <a href="#" aria-label="Source code">Code</a>
+              </div>
+            </div>
+            <h3>NextToMeet</h3>
+            <p>
+              A meeting scheduler. A user picks free time slots, shares one link, and
+              the guests confirm the time that fits them.
+            </p>
+            <ul class="tags">
+              <li>PHP</li><li>PostgreSQL</li><li>Google Cloud</li>
+            </ul>
+            <p class="project-win">Removes long back-and-forth messages about time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-tint" id="education">
+      <div class="wrap two-col">
+        <div>
+          <p class="section-label">04 — Education</p>
+          <h2>Where I study and how I learn</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <p class="timeline-date">Bachelor of Science</p>
+            <h3>Information Technology</h3>
+            <p class="timeline-org">[Your school name]</p>
+            <p>
+              Coursework in web development, database systems, networking and
+              software testing. I apply each topic to a working project, not only to
+              an exam.
+            </p>
+          </li>
+          <li class="timeline-item">
+            <p class="timeline-date">Outside class</p>
+            <h3>Self-study and projects</h3>
+            <p class="timeline-org">Four finished projects</p>
+            <p>
+              I learned PHP, SQL and Google Cloud by building the hostel system, the
+              UI visual builder, Clash of Mercy and NextToMeet. I test each feature
+              before I call it done.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="section-label">05 — Contact</p>
+          <h2>Looking for an intern who can build and test? Let's talk.</h2>
+          <p class="lede">
+            I am available for an internship. I can work on site or remote, and I
+            reply to every message within one day.
+          </p>
+        </div>
+        <div class="contact-card">
+          <a class="contact-row" href="mailto:your.email@example.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">your.email@example.com</span>
+          </a>
+          <a class="contact-row" href="https://github.com/asanroque07-cloud" target="_blank" rel="noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/asanroque07-cloud</span>
+          </a>
+          <a class="contact-row" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">Add your LinkedIn link</span>
+          </a>
+          <a class="contact-row" href="tel:+6300000000000">
+            <span class="contact-label">Phone</span>
+            <span class="contact-value">Add your phone number</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Arwyn Jericho S. San Roque. Built by hand with HTML and CSS.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
