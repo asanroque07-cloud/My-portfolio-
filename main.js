@@ -94,8 +94,13 @@
     meet: {
       title: "NextToMeet",
       screens: [
-        { src: "designs/meet-1.jpg", alt: "NextToMeet log in screen" },
-        { src: "designs/meet-2.jpg", alt: "NextToMeet sign up screen" }
+        { src: "designs/meet1.jpg", alt: "NextToMeet log in screen" },
+        { src: "designs/meet2.jpg", alt: "NextToMeet sign up screen" },
+        { src: "designs/meet3.jpg", alt: "NextToMeet log in screen" },
+        { src: "designs/meet4.jpg", alt: "NextToMeet sign up screen" },
+        { src: "designs/meet5.jpg", alt: "NextToMeet log in screen" },
+        { src: "designs/meet6.jpg", alt: "NextToMeet sign up screen" },
+        { src: "designs/meet7.jpg", alt: "NextToMeet log in screen" }
       ]
     }
   };
