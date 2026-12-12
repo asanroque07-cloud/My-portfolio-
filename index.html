@@ -201,8 +201,11 @@
             <div class="project-top">
               <span class="project-index">01</span>
               <div class="project-links">
-                <a href="https://bsauhostelmanagementsystem.42web.io/login.php" aria-label="Project demo">Link</a>
-                <a href="#" aria-label="Source code">Demo</a>
+                <a class="project-btn" href="https://bsauhostelmanagementsystem.42web.io/login.php" target="_blank" rel="noreferrer">Link</a>
+                <button class="project-btn project-btn-design" type="button" data-design="hostel">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10s3-5.5 8-5.5S18 10 18 10s-3 5.5-8 5.5S2 10 2 10z" /><circle cx="10" cy="10" r="2.4" /></svg>
+                  Design
+                </button>
               </div>
             </div>
             <h3>Hostel Management System</h3>
@@ -219,8 +222,11 @@
             <div class="project-top">
               <span class="project-index">02</span>
               <div class="project-links">
-                <a href="https://uivisualbuilder.vercel.app/" aria-label="Project demo">Link</a>
-                <a href="#" aria-label="Source code">Demo</a>
+                <a class="project-btn" href="https://uivisualbuilder.vercel.app/" target="_blank" rel="noreferrer">Link</a>
+                <button class="project-btn project-btn-design" type="button" data-design="builder">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10s3-5.5 8-5.5S18 10 18 10s-3 5.5-8 5.5S2 10 2 10z" /><circle cx="10" cy="10" r="2.4" /></svg>
+                  Design
+                </button>
               </div>
             </div>
             <h3>UI Visual Builder</h3>
@@ -237,8 +243,11 @@
             <div class="project-top">
               <span class="project-index">03</span>
               <div class="project-links">
-                <a href="https://clash-of-mercy.vercel.app/" aria-label="Project demo">Link</a>
-                <a href="#" aria-label="Source code">Demo</a>
+                <a class="project-btn" href="https://clash-of-mercy.vercel.app/" target="_blank" rel="noreferrer">Link</a>
+                <button class="project-btn project-btn-design" type="button" data-design="clash">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10s3-5.5 8-5.5S18 10 18 10s-3 5.5-8 5.5S2 10 2 10z" /><circle cx="10" cy="10" r="2.4" /></svg>
+                  Design
+                </button>
               </div>
             </div>
             <h3>Clash of Mercy</h3>
@@ -255,8 +264,11 @@
             <div class="project-top">
               <span class="project-index">04</span>
               <div class="project-links">
-                <a href="https://next-to-meet.onrender.com/" aria-label="Project demo">Link</a>
-                <a href="#" aria-label="Source code">Demo</a>
+                <a class="project-btn" href="https://next-to-meet.onrender.com/" target="_blank" rel="noreferrer">Link</a>
+                <button class="project-btn project-btn-design" type="button" data-design="meet">
+                  <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 10s3-5.5 8-5.5S18 10 18 10s-3 5.5-8 5.5S2 10 2 10z" /><circle cx="10" cy="10" r="2.4" /></svg>
+                  Design
+                </button>
               </div>
             </div>
             <h3>NextToMeet</h3>
@@ -344,6 +356,23 @@
       <a href="#top">Back to top</a>
     </div>
   </footer>
+
+  <div class="design-modal" id="designModal" hidden>
+    <div class="design-backdrop" data-design-close></div>
+    <div class="design-dialog" role="dialog" aria-modal="true" aria-labelledby="designTitle">
+      <div class="design-head">
+        <div>
+          <p class="design-kicker">Design preview</p>
+          <h3 class="design-title" id="designTitle">Project</h3>
+        </div>
+        <button class="design-close" type="button" data-design-close aria-label="Close design preview">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg>
+        </button>
+      </div>
+      <div class="design-strip" id="designStrip"></div>
+      <p class="design-hint">Swipe or scroll sideways to see every screen.</p>
+    </div>
+  </div>
 
   <script src="main.js"></script>
 </body>

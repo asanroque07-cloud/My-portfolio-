@@ -51,22 +51,103 @@
 
   if (reduceMotion || !("IntersectionObserver" in window)) {
     targets.forEach(function (el) { el.classList.add("is-visible"); });
-    return;
+  } else {
+    targets.forEach(function (el, i) {
+      el.classList.add("reveal");
+      el.style.transitionDelay = Math.min(i % 4, 3) * 70 + "ms";
+    });
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+
+    targets.forEach(function (el) { observer.observe(el); });
   }
 
-  targets.forEach(function (el, i) {
-    el.classList.add("reveal");
-    el.style.transitionDelay = Math.min(i % 4, 3) * 70 + "ms";
+  // Design viewer: a button on each project card shows the screens of that project.
+  var designs = {
+    hostel: {
+      title: "Hostel Management System",
+      screens: [
+        { src: "designs/hostel-1.jpg", alt: "Hostel Management System login screen" },
+        { src: "designs/hostel-2.jpg", alt: "Hostel Management System sign up screen" }
+      ]
+    },
+    builder: {
+      title: "UI Visual Builder",
+      screens: [
+        { src: "designs/builder-1.jpg", alt: "UI Visual Builder welcome screen" }
+      ]
+    },
+    clash: {
+      title: "Clash of Mercy",
+      screens: [
+        { src: "designs/clash-1.jpg", alt: "Clash of Mercy landing screen" },
+        { src: "designs/clash-2.jpg", alt: "Clash of Mercy feature screen" }
+      ]
+    },
+    meet: {
+      title: "NextToMeet",
+      screens: [
+        { src: "designs/meet-1.jpg", alt: "NextToMeet log in screen" },
+        { src: "designs/meet-2.jpg", alt: "NextToMeet sign up screen" }
+      ]
+    }
+  };
+
+  var modal = document.getElementById("designModal");
+  var strip = document.getElementById("designStrip");
+  var modalTitle = document.getElementById("designTitle");
+  var closeBtn = modal ? modal.querySelector(".design-close") : null;
+  var lastFocus = null;
+
+  function openDesign(key, trigger) {
+    var design = designs[key];
+    if (!design || !modal) return;
+
+    lastFocus = trigger || null;
+    modalTitle.textContent = design.title;
+    strip.textContent = "";
+
+    design.screens.forEach(function (screen) {
+      var img = document.createElement("img");
+      img.src = screen.src;
+      img.alt = screen.alt;
+      img.loading = "lazy";
+      strip.appendChild(img);
+    });
+
+    strip.scrollLeft = 0;
+    modal.hidden = false;
+    document.body.classList.add("is-locked");
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeDesign() {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("is-locked");
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll("[data-design]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      openDesign(btn.getAttribute("data-design"), btn);
+    });
   });
 
-  var observer = new IntersectionObserver(function (entries) {
-    entries.forEach(function (entry) {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
-      }
+  if (modal) {
+    modal.querySelectorAll("[data-design-close]").forEach(function (el) {
+      el.addEventListener("click", closeDesign);
     });
-  }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
 
-  targets.forEach(function (el) { observer.observe(el); });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") closeDesign();
+    });
+  }
 })();
