@@ -87,8 +87,16 @@
     clash: {
       title: "Clash of Mercy",
       screens: [
-        { src: "designs/clash-1.jpg", alt: "Clash of Mercy landing screen" },
-        { src: "designs/clash-2.jpg", alt: "Clash of Mercy feature screen" }
+        { src: "designs/com1.jpg", alt: "Clash of Mercy landing screen" },
+        { src: "designs/com2.jpg", alt: "Clash of Mercy feature screen" },
+        { src: "designs/com3.jpg", alt: "Clash of Mercy landing screen" },
+        { src: "designs/com4.jpg", alt: "Clash of Mercy feature screen" },
+        { src: "designs/com5.jpg", alt: "Clash of Mercy landing screen" },
+        { src: "designs/com6.jpg", alt: "Clash of Mercy feature screen" },
+        { src: "designs/com7.jpg", alt: "Clash of Mercy landing screen" },
+        { src: "designs/com8.jpg", alt: "Clash of Mercy feature screen" },
+        { src: "designs/com9.jpg", alt: "Clash of Mercy landing screen" }
+        
       ]
     },
     meet: {
