@@ -675,6 +675,7 @@ body.is-locked { overflow: hidden; }
 
 .design-strip {
   display: flex;
+  align-items: center;
   gap: 16px;
   overflow-x: auto;
   overflow-y: hidden;
@@ -684,15 +685,21 @@ body.is-locked { overflow: hidden; }
 }
 .design-strip img {
   flex: none;
+  cursor: zoom-in;
   height: min(64vh, 620px);
   width: auto;
+  max-width: 100%;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--card);
-  object-fit: cover;
-  object-position: top center;
-  scroll-snap-align: center;
+  object-fit: contain;
   box-shadow: 0 14px 30px -22px rgba(16, 24, 40, 0.5);
+}
+/* Wide screens: full width, no crop. */
+.design-strip img.is-landscape {
+  width: 100%;
+  height: auto;
+  max-height: min(64vh, 620px);
 }
 
 .design-hint {

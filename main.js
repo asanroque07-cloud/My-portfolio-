@@ -130,6 +130,20 @@
       img.src = screen.src;
       img.alt = screen.alt;
       img.loading = "lazy";
+      // Wide screens need a wide box, so the whole design shows.
+      var markOrientation = function () {
+        if (img.naturalWidth && img.naturalHeight) {
+          img.classList.toggle("is-landscape", img.naturalWidth > img.naturalHeight);
+        }
+      };
+      img.addEventListener("load", markOrientation);
+      if (img.complete) markOrientation();
+
+      // Tap a screen to open the full size file, so small phones can zoom in.
+      img.title = "Open full size";
+      img.addEventListener("click", function () {
+        window.open(screen.src, "_blank", "noopener");
+      });
       strip.appendChild(img);
     });
 
