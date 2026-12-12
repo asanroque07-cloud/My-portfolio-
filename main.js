@@ -94,9 +94,7 @@
         { src: "designs/com5.jpg", alt: "Clash of Mercy landing screen" },
         { src: "designs/com6.jpg", alt: "Clash of Mercy feature screen" },
         { src: "designs/com7.jpg", alt: "Clash of Mercy landing screen" },
-        { src: "designs/com8.jpg", alt: "Clash of Mercy feature screen" },
-        { src: "designs/com9.jpg", alt: "Clash of Mercy landing screen" }
-        
+        { src: "designs/com8.jpg", alt: "Clash of Mercy feature screen" }
       ]
     },
     meet: {
