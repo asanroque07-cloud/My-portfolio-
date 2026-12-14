@@ -74,14 +74,23 @@
     hostel: {
       title: "Hostel Management System",
       screens: [
-        { src: "designs/hostel-1.jpg", alt: "Hostel Management System login screen" },
-        { src: "designs/hostel-2.jpg", alt: "Hostel Management System sign up screen" }
+        { src: "designs/hm1.png", alt: "Hostel Management System login screen" },
+        { src: "designs/hm2.png", alt: "Hostel Management System sign up screen" },
+        { src: "designs/hm3.png", alt: "Hostel Management System login screen" },
+        { src: "designs/hm4.png", alt: "Hostel Management System sign up screen" },
+        { src: "designs/hm5.png", alt: "Hostel Management System login screen" },
+        { src: "designs/hm6.png", alt: "Hostel Management System sign up screen" },
+        { src: "designs/hm7.png", alt: "Hostel Management System sign up screen" }
       ]
     },
     builder: {
       title: "UI Visual Builder",
       screens: [
-        { src: "designs/builder-1.jpg", alt: "UI Visual Builder welcome screen" }
+        { src: "designs/ui1.png", alt: "UI Visual Builder welcome screen" },
+        { src: "designs/ui2.png", alt: "UI Visual Builder welcome screen" },
+        { src: "designs/ui3.png", alt: "UI Visual Builder welcome screen" },
+        { src: "designs/ui4.png", alt: "UI Visual Builder welcome screen" },
+        { src: "designs/ui5.png", alt: "UI Visual Builder welcome screen" }
       ]
     },
     clash: {
